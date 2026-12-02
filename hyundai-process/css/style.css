@@ -1,0 +1,128 @@
+/* 현대자동차 웹 리디자인 — 프로세스 페이지 (Figma "프로세스", 1920px 기준) */
+:root{--navy:#002c5f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.page{width:1920px;position:relative;font-family:Pretendard,sans-serif;color:#000;line-height:1.4;zoom:var(--z,1)}
+.abs{position:absolute}
+img{display:block}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{position:relative;overflow:hidden}
+ul{list-style:none}
+.white{color:#fff}
+.t20{font-size:20px;white-space:nowrap}
+.b{font-weight:700}.sb{font-weight:600}
+.kicker{font-size:20px;font-weight:600;color:var(--navy);letter-spacing:-.02em;white-space:nowrap}
+.h40{font-size:40px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.h38{font-size:38px;font-weight:700;color:var(--navy);white-space:nowrap}
+.d24{font-size:24px;font-weight:500;color:#444;letter-spacing:-.02em;white-space:nowrap}
+.d18{font-size:18px;font-weight:500;letter-spacing:-.02em;white-space:nowrap}
+
+/* 1. 썸네일 */
+.thumb{height:950px;background:#cfcfcf;color:#fff}
+.dim{position:absolute;inset:0;background:rgba(0,0,0,.3)}
+.dim5{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.logo{left:160px;top:115px}
+.vline{left:177px;top:714px;width:2px;height:119px;background:#fff}
+.th-txt{left:178px;top:621px;width:620px}
+.th-txt h1{font-size:24px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.th-desc{margin-top:20px;padding:0 20px;display:flex;flex-direction:column;gap:14px;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
+.info{left:1560px;top:721px;width:240px;height:130px;font-size:20px;letter-spacing:-.02em}
+.info div{position:absolute;left:0;display:flex}
+.info dt{width:114px;font-weight:600}
+.info dd{white-space:nowrap}
+
+/* 2. 문제 분석 */
+.problem{height:995px;padding:120px 160px 0}
+.sec-hd .h40{margin-top:14px;color:var(--navy)}
+.sec-hd .d24{margin-top:10px}
+.p-cards{margin-top:101px;display:flex;gap:20px}
+.p-cards li{position:relative;width:385px;height:370px;padding:40px;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;color:#fff;letter-spacing:-.02em}
+.p-cards li::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 2.2%,rgba(0,0,0,0));z-index:1}
+.p-cards h3,.p-cards p{position:relative;z-index:2;white-space:nowrap}
+.p-cards h3{font-size:24px;font-weight:500}
+.p-cards h3.b{font-weight:700}
+.p-cards p{font-size:16px;font-weight:300}
+.p-cards p.m{font-weight:500}
+.down{position:absolute;left:930px;top:844px}
+
+/* 3. 솔루션 */
+.solution{height:349px;text-align:center}
+.solution .kicker{position:absolute;left:0;width:1920px;top:24px}
+.solution .h38{position:absolute;left:0;width:1920px;top:86px}
+.sol-d{position:absolute;left:0;width:1920px;top:159px;font-size:20px;color:#444;white-space:nowrap}
+
+/* 4. AS IS - TO BE */
+.asis{height:950px;background:#cfcfcf;color:#fff}
+.asis-hd{left:461px;top:100px;width:998px;text-align:center}
+.asis-hd .h40{margin-top:34px}
+.asis-hd .d24{margin-top:10px;color:#fff}
+.pill{padding:10px 16px;border-radius:1000px;font-size:20px;font-weight:600;white-space:nowrap}
+.asis-pill{left:162px;top:443px;border:1px solid #ddd;color:#ddd;padding:10px 16px}
+.tobe-pill{left:162px;top:692px;background:var(--navy)}
+.row{left:297px;display:flex;gap:20px}
+.row li{width:350px;height:118px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:24px;letter-spacing:-.02em;white-space:nowrap}
+.asis-row{top:409px}
+.asis-row li{border:1px solid #d8d8d8;color:#d8d8d8;font-weight:500}
+.tobe-row{top:657px}
+.tobe-row li{background:var(--navy);font-weight:600}
+/* 점 + 아래로 이어지는 선 */
+.varrow{top:523px;width:8.4px;height:122px}
+.varrow::before{content:"";position:absolute;left:0;top:0;width:8.4px;height:8.4px;border-radius:50%;background:#fff}
+.varrow::after{content:"";position:absolute;left:3.7px;top:8.4px;width:1px;height:113.6px;background:#fff}
+
+/* 5. Typography & Color */
+.ds1{height:1180px;background:#e6f0fb}
+.ds1-hd{left:563px;top:130px;width:771px;text-align:center}
+.ds1-hd .h38{margin-top:20px}
+.ds1-hd .d24{margin-top:10px}
+.typo{left:160px;top:402px;width:790px;height:647px;background:#fff;border-radius:4px;padding:60px 50px}
+.typo-name{display:flex;justify-content:space-between;font-size:60px;white-space:nowrap}
+.typo-head{margin-top:40px;padding-bottom:16px;border-bottom:1px solid #000;display:flex;gap:235px;font-size:16px;letter-spacing:-.02em}
+.typo-head .sz{padding-left:30px}
+.typo-tbl{margin-top:40px;display:flex;gap:140px;align-items:center}
+.typo-tbl ul{display:flex;flex-direction:column;gap:20px;white-space:nowrap}
+.typo-tbl .c2{width:178px;gap:22px}
+.typo-tbl .c3{width:52px}
+.s40{font-size:40px;letter-spacing:-.02em}.s34{font-size:34px;letter-spacing:-.02em}.s28{font-size:28px;letter-spacing:-.02em}
+.s22{font-size:22px;letter-spacing:-.02em}.s20{font-size:20px;letter-spacing:-.02em}.s16{font-size:16px;letter-spacing:-.02em}
+.w6{font-weight:600}.w5{font-weight:500}
+.color{width:385px;border-radius:4px;padding:60px 50px;letter-spacing:-.02em}
+.cn{font-size:24px;font-weight:500}
+.cc{margin-top:6px;font-size:16px}
+.main-c{left:970px;top:402px;height:647px;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.main-c .big{font-size:36px;font-weight:500}
+.sub-k{left:1375px;top:402px;height:312px;background:#000;color:#fff}
+.sub-w{left:1375px;top:734px;height:315px;background:#fff}
+
+/* 6. Grid & Icon */
+.ds2{height:1080px}
+.ds2-hd{left:163px;top:100px}
+.ds2-hd .h38{margin-top:20px}
+.ds2-hd .d24{margin-top:10px}
+.d24.k{color:#000;font-weight:400}
+.box{width:790px;height:590px;border:1px solid var(--navy);border-radius:4px;overflow:hidden}
+.grid-box{left:160px;top:366px}
+.icon-box{left:964px;top:367px}
+.bx-t{font-size:24px;font-weight:500;letter-spacing:-.02em}
+.bx-d{font-size:16px;letter-spacing:-.02em;white-space:nowrap}
+.bx-l{font-size:16px;font-weight:500;letter-spacing:-.02em}
+
+/* 7. 목업 */
+.mock{height:950px}
+
+/* 8. 메인 페이지 구성 설명 */
+.detail{height:4029px}
+.final{left:599px;top:134px}
+.mega{left:43px;top:259px}
+.ann h3{font-size:20px;font-weight:600}
+.ann p{margin-top:12px;font-size:18px;font-weight:500;letter-spacing:-.02em;white-space:nowrap}
+.ann p.r{font-weight:400}
+.ann.l{text-align:right}
+.ann p.wrap{white-space:normal}
+/* 연결선: 글 쪽에 점, 화면 쪽으로 선 */
+.con{height:6px}
+.con::before{content:"";position:absolute;top:2.5px;height:1px;background:#000}
+.con::after{content:"";position:absolute;top:0;width:6px;height:6px;border-radius:50%;background:#000}
+.con.dl::before{left:3px;right:0}.con.dl::after{left:0}
+.con.dr::before{left:0;right:3px}.con.dr::after{right:0}

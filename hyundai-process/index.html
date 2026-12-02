@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현대자동차 웹 리디자인 — 프로세스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page" id="page">
+
+<!-- 1. 썸네일 -->
+<section class="thumb">
+  <img class="cover" src="assets/hero.jpg" alt="">
+  <div class="dim"></div>
+  <img class="abs logo" src="assets/logo-w.png" alt="HYUNDAI" width="675" height="95">
+  <p class="abs t20 sb white" style="left:1621px;top:128px">WEB REDESIGN</p>
+  <i class="abs vline" aria-hidden="true"></i>
+  <div class="abs th-txt">
+    <h1>사람을 위한 기술로<br>더 나은 이동을 만드는 현대자동차</h1>
+    <div class="th-desc">
+      <p>현대자동차는 ‘휴머니티를 향한 진보’를 바탕으로 다양한 차량과 기술을 통해<br>일상의 이동 경험을 넓혀가는 모빌리티 브랜드입니다.</p>
+      <p>차량의 특징과 실제 사용 장면을 이미지로 보여주고, 방문 목적에 맞춰 메뉴를<br>정리해 제품 탐색부터 구매까지 이어지도록 리디자인 했습니다.</p>
+    </div>
+  </div>
+  <dl class="abs info">
+    <div style="top:0"><dt>Tool</dt><dd>Figma</dd></div>
+    <div style="top:48px"><dt>기여도</dt><dd>개인 100%</dd></div>
+    <div style="top:91px"><dt>진행 기간</dt><dd>2026.11~</dd></div>
+  </dl>
+</section>
+
+<!-- 2. 문제 분석 -->
+<section class="problem">
+  <div class="sec-hd">
+    <p class="kicker">Problem</p>
+    <h2 class="h40">분산된 차량 탐색 경로와 흐려진 브랜드 메시지</h2>
+    <p class="d24">기존 현대자동차 메인 페이지를 사용자 이용 흐름과 브랜드 전달 방식의 관점에서 분석해, 리디자인에서 해결할 네 가지 과제를 도출했습니다.</p>
+  </div>
+  <ul class="p-cards">
+    <li><img class="cover" src="assets/p1.jpg" alt=""><h3 class="b">방문 목적별<br>진입 경로 불명확</h3><p class="m">차량 탐색·구매·관리 기능이 메뉴와 바로가기에<br>흩어져 있어, 첫 방문자는 모델 비교나 시승 신청을<br>어디에서 시작할지 직접 찾아야 합니다.</p></li>
+    <li><img class="cover" src="assets/p2.jpg" alt=""><h3>제품 탐색 후 구매 판단에<br>필요한 정보의 끊김.</h3><p>제원·실사용 후기·카탈로그·견적이<br>서로 다른 경로에 있어, 관심 차량을 중심으로<br>구매 검토를 이어가기 어렵습니다.</p></li>
+    <li><img class="cover" src="assets/p3.jpg" alt=""><h3>메인에서 전달하는 정보<br>우선순위의 모호함.</h3><p>유사한 레이아웃의 반복으로<br>섹션 간 시각적 전환이 약하고,<br>각 섹션의 정보 우선순위가 모호합니다.</p></li>
+    <li><img class="cover" src="assets/p4.jpg" alt=""><h3>브랜드 비전과 실제<br>사용 경험의 연결이 부족.</h3><p>‘휴머니티를 향한 진보’라는 비전이 전동화와<br>커넥티드 기술을 통해 일상에서 어떻게 구현되는지<br>보여주는 장면이 부족합니다.</p></li>
+  </ul>
+  <img class="down" src="assets/arrow-down.svg" alt="" width="60" height="60">
+</section>
+
+<!-- 3. 솔루션 -->
+<section class="solution">
+  <p class="kicker">Solution</p>
+  <h2 class="h38">방문 목적에 맞춰 차량 탐색과 구매를 잇는 메인 페이지</h2>
+  <p class="sol-d">상단 메뉴를 방문 목적별로 나누고 견적·시승은 퀵 메뉴에서 바로 시작할 수 있도록 구성했습니다.<br>본문은 큰 차량 이미지와 카드·여백·네이비 포인트로 정보의 위계를 잡아, 차종별 탐색에서 카탈로그·후기 확인, 견적·구매로 이어지도록 설계했습니다.</p>
+</section>
+
+<!-- 4. AS IS - TO BE -->
+<section class="asis">
+  <img class="cover" src="assets/asis-bg.jpg" alt="">
+  <div class="dim5"></div>
+  <div class="abs asis-hd">
+    <p class="t20 b">AS IS - TO BE</p>
+    <h2 class="h40">내게 맞는 차를 메인 페이지에서 더 쉽게 찾을 수 없을까?</h2>
+    <p class="d24">차량을 처음 둘러보는 순간부터 구매를 검토하는 단계까지, 방문 목적에 맞춰 메인 페이지를 재구성했습니다.</p>
+  </div>
+  <span class="abs pill asis-pill">AS-IS</span>
+  <span class="abs pill tobe-pill">TO-BE</span>
+  <ul class="abs row asis-row"><li>제품 외관 중심</li><li>반복적인 레이아웃</li><li>기능 나열형 구조</li><li>분산된 구매 경로</li></ul>
+  <ul class="abs row tobe-row"><li>브랜드 경험 중심</li><li>콘텐츠 별 레이아웃</li><li>방문 목적 중심 구조</li><li>탐색에서 구매로 이어지는 흐름</li></ul>
+  <i class="abs varrow" style="left:462px" aria-hidden="true"></i>
+  <i class="abs varrow" style="left:833px" aria-hidden="true"></i>
+  <i class="abs varrow" style="left:1208px" aria-hidden="true"></i>
+  <i class="abs varrow" style="left:1580px" aria-hidden="true"></i>
+</section>
+
+<!-- 5. 디자인 시스템 : Typography & Color -->
+<section class="ds1">
+  <div class="abs ds1-hd">
+    <p class="kicker">Design System</p>
+    <h2 class="h38">Typography &amp; Color</h2>
+    <p class="d24">프리텐다드의 크기와 굵기를 달리해 제목·본문·버튼의 위계를 명확히 했습니다.<br>현대 블루로 브랜드의 인상을 유지하고, 흑백 대비로 텍스트의 가독성을 높였습니다.</p>
+  </div>
+  <div class="abs typo">
+    <div class="typo-name"><span>Pretendard</span><span>프리텐다드</span></div>
+    <div class="typo-head"><span>Scale</span><span>Weight</span><span class="sz">Size</span></div>
+    <div class="typo-tbl">
+      <ul class="c1"><li class="s40">Title</li><li class="s34">Sub Title</li><li class="s28">본문</li><li class="s22">설명1</li><li class="s20">설명2</li><li class="s16">버튼</li></ul>
+      <ul class="c2"><li class="s40 w6">Semi Bold</li><li class="s34 w5">Medium</li><li class="s28 w5">Medium</li><li class="s22">Regular</li><li class="s20">Regular</li><li class="s16 w5">Medium</li></ul>
+      <ul class="c3"><li class="s40">40</li><li class="s34">34</li><li class="s28">28</li><li class="s22">22</li><li class="s20">20</li><li class="s16">16</li></ul>
+    </div>
+  </div>
+  <div class="abs color main-c"><div><p class="cn">Main</p><p class="cc"># 002C5F</p></div><p class="big">Hyundai Blue</p></div>
+  <div class="abs color sub-k"><p class="cn">Sub</p><p class="cc"># FFFFFF</p></div>
+  <div class="abs color sub-w"><p class="cn">Sub</p><p class="cc"># 000000</p></div>
+</section>
+
+<!-- 6. 디자인 시스템 : Grid & Icon -->
+<section class="ds2">
+  <div class="abs ds2-hd">
+    <p class="kicker">Design System</p>
+    <h2 class="h38">Grid &amp; Icon</h2>
+    <p class="d24 k">12컬럼 그리드로 섹션 간 정렬과 여백의 기준을 맞췄습니다.<br>퀵메뉴에는 아이콘을 적용해 필요한 기능을 빠르게 찾을 수 있도록 했습니다.</p>
+  </div>
+  <div class="abs box grid-box">
+    <div class="abs" style="left:78px;top:70px">
+      <h3 class="bx-t">Grid</h3>
+      <p class="bx-d" style="margin-top:16px">Grid : 1600px</p>
+      <p class="bx-d" style="margin-top:10px">12 colums / 160px margin / 20px gutter</p>
+    </div>
+    <img class="abs" style="left:78px;top:222px" src="assets/grid.png" alt="1600px 콘텐츠 영역, 12컬럼, 20px 거터, 좌우 160px 여백 그리드" width="634" height="343">
+  </div>
+  <div class="abs box icon-box">
+    <div class="abs" style="left:59px;top:56px">
+      <h3 class="bx-t">Icon</h3>
+      <p class="bx-d" style="margin-top:16px">기존 아이콘의 형태를 유지하고 현대자동차의 메인 컬러를<br>포인트로 적용해, 메뉴 전반에 브랜드의 일관성을 더했습니다.</p>
+    </div>
+    <div class="abs" style="left:60px;top:239px">
+      <p class="bx-l">Quick Menu Icon</p>
+      <img style="margin-top:20px" src="assets/icon-quick1.svg" alt="견적내기, 구매 상담, 시승 신청, 판매처 검색, 중고차 아이콘" width="603" height="55">
+      <img style="margin-top:20px" src="assets/icon-quick2.svg" alt="정비예약, SHOP, 충전소 찾기, 네비 업데이트 아이콘" width="462" height="55">
+    </div>
+    <div class="abs" style="left:60px;top:469px">
+      <p class="bx-l">Floating Menu Icon</p>
+      <img style="margin-top:20px;margin-left:-3px" src="assets/icon-float.svg" alt="이달의 구매혜택, 디지털 카탈로그, 가격표, 카탈로그 아이콘" width="461" height="32">
+    </div>
+  </div>
+</section>
+
+<!-- 7. 메인 페이지 목업 -->
+<section class="mock">
+  <img class="cover" src="assets/mockup.jpg" alt="리디자인한 현대자동차 메인 페이지 목업">
+  <div class="abs" style="left:101px;top:106px">
+    <p class="kicker">Main Page</p>
+    <p class="d18" style="margin-top:20px">현대자동차 메인 페이지를 방문 목적에 맞는<br>기능을 찾고 관심 차량의 정보를 확인한 뒤 다음<br>행동으로 이어갈 수 있도록 재구성했습니다.</p>
+  </div>
+</section>
+
+<!-- 8. 메인 페이지 구성 설명 -->
+<section class="detail">
+  <img class="abs final" src="assets/final.jpg" alt="리디자인한 메인 페이지 전체 화면" width="915" height="3812">
+  <img class="abs mega" src="assets/mega.jpg" alt="상단 메뉴에 마우스를 올렸을 때 펼쳐지는 메가 메뉴" width="470" height="330">
+
+  <!-- 왼쪽 설명 (오른쪽 정렬, 점이 글 쪽) -->
+  <div class="abs ann l" style="left:51px;top:134px;width:455px"><h3>Header</h3><p>여러 메뉴에 흩어져 있던 기능을 모델 탐색 · 구매 · 차량 관리<br>고객지원 등 방문 목적별로 정리하여, 차종을 정하지 않은<br>사용자도 우측의 ‘내 차 추천받기’에서 탐색을 시작할 수 있도록 기획</p></div>
+  <i class="abs con dl" style="left:526px;top:138px;width:125px"></i>
+  <div class="abs ann l" style="left:173px;top:701px;width:349px"><h3>Quick Menu</h3><p>견적·시승·정비처럼 방문 목적이 분명한<br>사용자들이 원하는 기능을 빠르게 찾을 수 있습니다.</p></div>
+  <i class="abs con dl" style="left:542px;top:714px;width:109px"></i>
+  <div class="abs ann l" style="left:212px;top:1383px;width:310px"><h3>전기차</h3><p>충전 정보를 찾는 사용자와 차량을<br>검토하는 사용자가 각자의 목적에 맞는 영역을<br>바로 찾을 수 있도록 구성했습니다.</p></div>
+  <i class="abs con dl" style="left:542px;top:1393px;width:109px"></i>
+  <div class="abs ann l" style="left:86px;top:2429px;width:428px"><h3>후기</h3><p class="r">실제 구매자가 느낀 공간과 승차감을 확인하고,<br>후기 태그를 통해 관심 있는 정보를 빠르게 파악할 수 있습니다.</p></div>
+  <i class="abs con dl" style="left:534px;top:2441px;width:109px"></i>
+  <div class="abs ann l" style="left:128px;top:3206px;width:386px"><h3>이벤트</h3><p>제목·설명·기간을 배치해 하나의 카드로 묶고<br>3개 카드 하단에 전체 보기 버튼을 추가했습니다.</p></div>
+  <i class="abs con dl" style="left:534px;top:3218px;width:109px"></i>
+  <div class="abs ann l" style="left:154px;top:3721px;width:360px"><h3>푸터</h3><p class="wrap">기업정보를 찾는 방문과 문의 목적의 방문을 고려하여 기업 정보 및 고객 센터 정보를 추가했습니다.</p></div>
+  <i class="abs con dl" style="left:534px;top:3733px;width:109px"></i>
+
+  <!-- 오른쪽 설명 -->
+  <i class="abs con dr" style="left:1444px;top:303px;width:101px"></i>
+  <div class="abs ann" style="left:1565px;top:292px;width:273px"><h3>Hero</h3><p>차체의 볼륨을 강조할 수 있는 이미지와<br>‘자세히 보기’를 배치해 첫 화면의 관심이<br>차량 탐색으로 이어지도록 설계</p></div>
+  <i class="abs con dr" style="left:1425px;top:914px;width:131px"></i>
+  <div class="abs ann" style="left:1576px;top:902px"><h3>Model</h3><p>관심 차종을 좁힌 뒤 모델 카드에서 견적과<br>카탈로그를 확인할 수 있도록 설계</p></div>
+  <i class="abs con dr" style="left:1418px;top:1921px;width:131px"></i>
+  <div class="abs ann" style="left:1569px;top:1909px;width:296px"><h3>Trend report</h3><p class="wrap">분기별 주요 소식을 배치하여 현대자동차의<br>브랜드 비전과 어떤 이동 경험을 제안하는지 보여줍니다.</p></div>
+  <i class="abs con dr" style="left:1431px;top:2766px;width:132px"></i>
+  <div class="abs ann" style="left:1583px;top:2763px;width:294px"><h3>Hyundai Shop</h3><p>메인에서 인기 상품과 가격을 빠르게<br>훑을 수 있습니다. shop 버튼으로 쇼핑몰로<br>이동하는 행동을 명확히 했습니다.</p></div>
+  <i class="abs con dr" style="left:1431px;top:3561px;width:132px"></i>
+  <div class="abs ann" style="left:1583px;top:3558px"><h3>배너</h3><p>차량과 구매 혜택을 살펴본 사용자가<br>차량 이용과 관련된 카드 혜택까지<br>알아볼 수 있도록 진입점을 마련했습니다.</p></div>
+</section>
+
+</div>
+<script>
+  // 1920px 디자인을 화면 너비에 맞춰 축소
+  (() => {
+    const page = document.getElementById("page");
+    const fit = () => page.style.setProperty("--z", Math.min(1, document.documentElement.clientWidth / 1920));
+    new ResizeObserver(fit).observe(document.documentElement); fit();
+  })();
+</script>
+</body>
+</html>
