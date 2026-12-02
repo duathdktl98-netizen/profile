@@ -1,0 +1,111 @@
+/* SOAPHE 브랜딩 — 프로세스 페이지 (Figma "Frame 501", 1920px 기준) */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.page{width:1920px;position:relative;font-family:Pretendard,sans-serif;color:#000;zoom:var(--z,1)}
+.abs{position:absolute}
+img{display:block}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{position:relative;overflow:hidden;height:950px}
+ul{list-style:none}
+p{white-space:nowrap}
+.m{font-weight:500}.sb{font-weight:600}.l{font-weight:300}
+.brown{color:#33270d}.c333{color:#333}
+.f12{font-size:12px}
+.w14{font-size:14px;color:#fff}.w16{font-size:16px;color:#fff}
+.kick{font-size:16px;font-weight:500}
+.h22{margin-top:18px;font-size:22px;font-weight:600}
+.body{font-size:16px;line-height:1.8;letter-spacing:-.01em}
+.b16{font-size:16px;line-height:1.8;letter-spacing:-.01em}
+.t20{font-size:20px;line-height:1.8;letter-spacing:-.01em;color:#333}
+.t20 b{font-weight:600}
+.src{font-size:14px;color:#828282}
+.gotu{font-family:Gotu,serif}
+.mono{font-family:"Geist Mono",monospace}
+
+/* 1. 썸네일 */
+.th-info{color:#fff;font-size:16px}
+.th-info p+p{margin-top:12px;display:flex;align-items:center;gap:8px}
+.dot{width:2px;height:2px;border-radius:50%;background:#fff}
+
+/* 2~3 */
+.s-story{height:695px;background:#f8f2e2}
+.s-gift{background:#e7e0ce}
+
+/* 4~5. 시장조사 */
+.s-cream{background:#fffbf0}
+.legend{display:flex;gap:50px;font-size:12px;color:#403a35}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:8px;height:8px;border-radius:50%}
+.big{font-size:40px;font-weight:300;color:#33270d;line-height:1.2}
+.big small{margin-left:6px;font-size:28px;font-weight:400;vertical-align:top}
+.bar-n{font-size:16px;font-weight:500}
+
+/* 6. 인사이트 */
+.s-insight{height:480px;background:#e7e0ce}
+.ins{margin-top:20px;font-size:22px;line-height:1.8;letter-spacing:-.01em;color:#333}
+.ins b{font-weight:600}
+
+/* 7. 포지셔닝 맵 */
+.s-pos{height:1080px}
+.yaxis{width:55px;display:flex;flex-direction:column;align-items:center;gap:16px;font-size:16px;font-weight:500;color:#333}
+.yaxis i{width:1px;height:425px;background:#333}
+.xaxis{width:760px;height:30px;display:flex;align-items:center;gap:16px;font-size:16px;font-weight:500;color:#333}
+.xaxis i{flex:1;height:1px;background:#333}
+.pt{display:flex;align-items:center;gap:6px;font-size:14px;color:#414141}
+.pt i{width:12px;height:12px;border-radius:50%;background:#b4aaa0}
+
+/* 8. 페르소나 */
+.s-persona{height:803px}
+.per{display:flex;align-items:center;gap:20px}
+.av{width:106px;height:108px;border-radius:50%;background:#f5f5f5;border:1.1px solid #cfcfcf;flex:none}
+.q{font-size:22px;font-weight:500;line-height:1.4;color:#333}
+.who{margin-top:10px;font-size:16px;color:#828282}
+.lab{margin-bottom:12px;font-size:16px;font-weight:500;color:#414141}
+
+/* 9. 브랜드 미션 */
+.s-mission{background:#ebe6d6}
+.mis{width:1520px;display:flex;align-items:center;justify-content:space-between}
+.mis ul{display:flex;gap:24px}
+.mis li{position:relative;width:364px;height:479px;background:#9f9f9f}
+.mis li span{position:absolute;left:28px;top:421px;font-size:20px;font-weight:500;color:#fff}
+
+/* 11. 디자인 콘셉트 */
+.s-concept{background:#a2a2a2}
+.circ{top:363px;width:420px;height:420px;border:1px solid #fff;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;color:#fff;font-weight:500;text-align:center}
+.circ p{font-size:20px}
+.circ ul{display:flex;flex-direction:column;gap:14px;font-size:16px}
+
+/* 12. 컬러 */
+.typo{left:0;top:0;width:960px;height:950px;background:#251c08}
+.t22{display:flex;gap:24px;font-size:22px;color:#fff}
+.chips{left:1173px;top:115px;display:flex;flex-direction:column;gap:50px}
+.chips li{width:552px;height:104px;padding:40px 20px;font-size:20px;line-height:24px;color:#fff}
+
+/* 13. 로고 */
+.logo-t{top:434px;font-size:20px;line-height:1.8;letter-spacing:-.01em;color:#161616;text-align:center}
+
+/* 16. 제품 */
+.s-prod{display:flex}
+.half{position:relative;width:960px;height:950px;overflow:hidden}
+.card{position:absolute;left:208px;top:57px;width:544px;height:835px;background:#f4f1ea;overflow:hidden}
+.card .mono{position:absolute;font-size:16px;color:#333}
+.card .n{left:35px;top:33px;font-size:20px}
+.card .d{color:#414141}
+.tex{position:absolute;left:25px;top:459px}
+
+/* 17·22. 이미지 자리 */
+.ph{transform:translateX(-50%);font-size:64px;line-height:1.8;letter-spacing:-.01em}
+.grid-spec{display:flex;gap:24px}
+
+/* 19. 메인 페이지 */
+.s-main{height:2277px;background:#d2d2d2}
+.an{display:flex;align-items:flex-start;gap:10px;color:#fff}
+.an p{font-size:16px;line-height:1.8;letter-spacing:-.01em}
+.an p.s14{font-size:14px}
+.an.l p{text-align:right}
+.an i{flex:none;width:77px;height:10px;border-bottom:1px solid #fff}
+
+/* 21. 카테고리 */
+.s-cat{height:1937px;background:#ebe6d6}
+.flow{left:0;top:227px}
